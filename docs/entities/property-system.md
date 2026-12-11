@@ -150,6 +150,9 @@ public MyObject()
 }
 ```
 
+> [!NOTE]
+>  Calling `OnChanged` more than once replaces the previously registered callback. To run multiple handlers, call them from a single `OnChanged` callback.
+
 or directly interact with the property definition:
 
 ```csharp
